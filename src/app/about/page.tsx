@@ -175,7 +175,7 @@ export default function AboutPage() {
           {/* VIP Cast Member Image */}
           <div className="flex justify-center my-8">
             <img
-              src="/vip-cast-member.jpg"
+              src="/diane-salman-vip-cast-member.jpg"
               alt="Diane Salman MBA - VIP Cast Member, Legacy Makers"
               className="rounded-xl shadow-2xl max-w-2xl w-full"
             />
