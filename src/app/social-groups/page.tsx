@@ -2,7 +2,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/social-groups" },
-  title: "For Social Groups - Diane Salman MBA",
+  title: "For Social Groups - Diane Salman, MBA",
   description: "Guidance for community support groups helping trauma survivors.",
 };
 
@@ -18,7 +18,7 @@ export default function SocialGroupsPage() {
         </div>
 
         <section className="bg-white rounded-lg p-8 shadow-md mb-12">
-          <h2 className="text-3xl font-bold text-[#209bab] mb-6">
+          <h2 className="text-3xl font-bold text-[#0097B2] mb-6">
             The Power of Community
           </h2>
           <p className="text-gray-700 mb-4">Groups help survivors rebuild by offering:</p>
@@ -35,9 +35,9 @@ export default function SocialGroupsPage() {
           </p>
         </section>
 
-        <div className="text-center bg-gradient-to-r from-[#b18c57] to-[#209bab] text-white rounded-lg p-12">
-          <h2 className="text-3xl font-bold mb-4">You're Not Alone in This Journey</h2>
-          <p className="text-xl max-w-3xl mx-auto">
+        <div className="text-center bg-[#202A30] border-t-4 border-[#DB910F] text-white rounded-lg p-12">
+          <h2 className="text-[#DB910F] text-3xl font-bold mb-4">You're Not Alone in This Journey</h2>
+          <p className="text-[#CBD5E1] text-xl max-w-3xl mx-auto">
             Support groups provide a safe space to process, heal, and grow together.
           </p>
         </div>

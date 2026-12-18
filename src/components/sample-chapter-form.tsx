@@ -45,7 +45,7 @@ export function SampleChapterForm() {
 
   if (status === "success") {
     return (
-      <div className="mt-5 p-5 bg-teal-50 rounded-xl border border-teal-200 text-sm leading-relaxed text-slate-700">
+      <div className="mt-5 p-5 bg-[#0097B2]/10 rounded-xl border border-[#0097B2]/30 text-sm leading-relaxed text-slate-700">
         Thank you. Your request has been received. We are preparing the memoir
         excerpt and will email it to you shortly.
       </div>
@@ -63,7 +63,7 @@ export function SampleChapterForm() {
           name="name"
           type="text"
           required
-          className="w-full px-4 py-3 text-sm rounded-lg border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600"
+          className="w-full px-4 py-3 text-sm rounded-lg border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0097B2] focus:border-[#0097B2]"
         />
       </div>
 
@@ -76,7 +76,7 @@ export function SampleChapterForm() {
           name="email"
           type="email"
           required
-          className="w-full px-4 py-3 text-sm rounded-lg border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600"
+          className="w-full px-4 py-3 text-sm rounded-lg border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0097B2] focus:border-[#0097B2]"
         />
       </div>
 
@@ -88,7 +88,7 @@ export function SampleChapterForm() {
           id="sc-phone"
           name="phone"
           type="tel"
-          className="w-full px-4 py-3 text-sm rounded-lg border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-teal-600 focus:border-teal-600"
+          className="w-full px-4 py-3 text-sm rounded-lg border border-slate-300 text-slate-900 focus:outline-none focus:ring-2 focus:ring-[#0097B2] focus:border-[#0097B2]"
         />
       </div>
 
@@ -99,7 +99,7 @@ export function SampleChapterForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-teal-700 rounded-lg hover:bg-teal-800 disabled:opacity-60 disabled:cursor-not-allowed"
+        className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-[#0097B2] rounded-lg hover:bg-[#007f96] disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {status === "submitting" ? "Sending…" : "Send Me the Sample Chapter"}
       </button>

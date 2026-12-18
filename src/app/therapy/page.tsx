@@ -2,7 +2,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/therapy" },
-  title: "Therapy - Diane Salman MBA",
+  title: "Therapy - Diane Salman, MBA",
   description: "Understanding therapy as part of trauma recovery and emotional healing.",
 };
 
@@ -18,7 +18,7 @@ export default function TherapyPage() {
         </div>
 
         <section className="bg-white rounded-lg p-8 shadow-md mb-12">
-          <h2 className="text-3xl font-bold text-[#b18c57] mb-6">
+          <h2 className="text-3xl font-bold text-[#DB910F] mb-6">
             Therapy — Emotional Processing
           </h2>
           <p className="text-gray-700 mb-4">Therapy provides:</p>
@@ -35,9 +35,9 @@ export default function TherapyPage() {
           </p>
         </section>
 
-        <div className="text-center bg-gradient-to-r from-[#b18c57] to-[#209bab] text-white rounded-lg p-12">
-          <h2 className="text-3xl font-bold mb-4">Part of a Holistic Approach</h2>
-          <p className="text-xl max-w-3xl mx-auto">
+        <div className="text-center bg-[#202A30] border-t-4 border-[#DB910F] text-white rounded-lg p-12">
+          <h2 className="text-[#DB910F] text-3xl font-bold mb-4">Part of a Holistic Approach</h2>
+          <p className="text-[#CBD5E1] text-xl max-w-3xl mx-auto">
             Therapy is one sphere of the 3 Sphere Recovery Method, working together with medication and spiritual inner healing.
           </p>
         </div>
