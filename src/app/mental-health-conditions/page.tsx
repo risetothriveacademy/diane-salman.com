@@ -2,7 +2,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/mental-health-conditions" },
-  title: "Mental Health Conditions - Diane Salman MBA",
+  title: "Mental Health Conditions - Diane Salman, MBA",
   description: "Understanding mental health conditions related to trauma, anxiety, depression, and PTSD",
 };
 
@@ -18,7 +18,7 @@ export default function MentalHealthConditionsPage() {
         <div className="space-y-8">
           {/* Anxiety Disorders */}
           <div className="bg-white rounded-lg shadow-md p-8">
-            <h2 className="text-3xl font-semibold mb-4 text-[#209bab]">
+            <h2 className="text-3xl font-semibold mb-4 text-[#0097B2]">
               Anxiety Disorders
             </h2>
             <p className="text-gray-700 text-lg mb-4">
@@ -27,7 +27,7 @@ export default function MentalHealthConditionsPage() {
               that interferes with daily life.
             </p>
             <div className="bg-blue-50 p-6 rounded-lg">
-              <h3 className="font-semibold text-lg mb-2 text-[#209bab]">Common Symptoms:</h3>
+              <h3 className="font-semibold text-lg mb-2 text-[#0097B2]">Common Symptoms:</h3>
               <ul className="space-y-2 text-gray-700">
                 <li>• Persistent worry and fear</li>
                 <li>• Racing heart and difficulty breathing</li>
@@ -40,7 +40,7 @@ export default function MentalHealthConditionsPage() {
 
           {/* Depression */}
           <div className="bg-white rounded-lg shadow-md p-8">
-            <h2 className="text-3xl font-semibold mb-4 text-[#b18c57]">
+            <h2 className="text-3xl font-semibold mb-4 text-[#DB910F]">
               Depression
             </h2>
             <p className="text-gray-700 text-lg mb-4">
@@ -48,8 +48,8 @@ export default function MentalHealthConditionsPage() {
               feel, and function. It can be triggered by trauma, loss, or prolonged stress, and requires
               both spiritual and professional support for recovery.
             </p>
-            <div className="bg-amber-50 p-6 rounded-lg">
-              <h3 className="font-semibold text-lg mb-2 text-[#b18c57]">Common Symptoms:</h3>
+            <div className="bg-[#DB910F]/10 p-6 rounded-lg">
+              <h3 className="font-semibold text-lg mb-2 text-[#DB910F]">Common Symptoms:</h3>
               <ul className="space-y-2 text-gray-700">
                 <li>• Persistent sadness or emptiness</li>
                 <li>• Loss of interest in activities once enjoyed</li>
@@ -62,7 +62,7 @@ export default function MentalHealthConditionsPage() {
 
           {/* PTSD */}
           <div className="bg-white rounded-lg shadow-md p-8">
-            <h2 className="text-3xl font-semibold mb-4 text-[#209bab]">
+            <h2 className="text-3xl font-semibold mb-4 text-[#0097B2]">
               Post-Traumatic Stress Disorder (PTSD)
             </h2>
             <p className="text-gray-700 text-lg mb-4">
@@ -70,7 +70,7 @@ export default function MentalHealthConditionsPage() {
               but anyone who has endured severe trauma, including abuse, accidents, loss, or life-threatening situations.
             </p>
             <div className="bg-blue-50 p-6 rounded-lg">
-              <h3 className="font-semibold text-lg mb-2 text-[#209bab]">Common Symptoms:</h3>
+              <h3 className="font-semibold text-lg mb-2 text-[#0097B2]">Common Symptoms:</h3>
               <ul className="space-y-2 text-gray-700">
                 <li>• Intrusive memories or flashbacks</li>
                 <li>• Nightmares and sleep disturbances</li>
@@ -83,7 +83,7 @@ export default function MentalHealthConditionsPage() {
 
           {/* Grief and Loss */}
           <div className="bg-white rounded-lg shadow-md p-8">
-            <h2 className="text-3xl font-semibold mb-4 text-[#b18c57]">
+            <h2 className="text-3xl font-semibold mb-4 text-[#DB910F]">
               Complicated Grief
             </h2>
             <p className="text-gray-700 text-lg mb-4">
@@ -91,8 +91,8 @@ export default function MentalHealthConditionsPage() {
               making it difficult to move forward. It can affect every aspect of life and requires compassionate,
               faith-based support.
             </p>
-            <div className="bg-amber-50 p-6 rounded-lg">
-              <h3 className="font-semibold text-lg mb-2 text-[#b18c57]">Common Symptoms:</h3>
+            <div className="bg-[#DB910F]/10 p-6 rounded-lg">
+              <h3 className="font-semibold text-lg mb-2 text-[#DB910F]">Common Symptoms:</h3>
               <ul className="space-y-2 text-gray-700">
                 <li>• Intense longing for the deceased or lost situation</li>
                 <li>• Difficulty accepting the loss</li>
@@ -104,13 +104,13 @@ export default function MentalHealthConditionsPage() {
           </div>
 
           {/* Faith-Based Hope */}
-          <div className="bg-gradient-to-r from-[#209bab] to-[#b18c57] text-white rounded-lg p-12 text-center">
-            <h2 className="text-3xl font-bold mb-4">There is Hope for Healing</h2>
-            <p className="text-xl mb-6 max-w-3xl mx-auto">
+          <div className="bg-[#202A30] border-t-4 border-[#DB910F] text-white rounded-lg p-12 text-center">
+            <h2 className="text-[#DB910F] text-3xl font-bold mb-4">There is Hope for Healing</h2>
+            <p className="text-[#CBD5E1] text-xl mb-6 max-w-3xl mx-auto">
               No matter what mental health condition you're facing, you are not alone. Through faith,
               professional support, and community, recovery is possible.
             </p>
-            <blockquote className="border-l-4 border-white pl-6 italic text-lg my-8 max-w-2xl mx-auto">
+            <blockquote className="border-l-4 border-[#0097B2] pl-6 italic text-lg my-8 max-w-2xl mx-auto">
               "He heals the brokenhearted and binds up their wounds."
               <footer className="text-sm mt-2 not-italic">— Psalm 147:3 (NIV)</footer>
             </blockquote>

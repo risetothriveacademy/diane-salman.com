@@ -2,7 +2,7 @@ import { Metadata } from "next";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/church" },
-  title: "For Churches - Diane Salman MBA",
+  title: "For Churches - Diane Salman, MBA",
   description: "Trauma-informed ministry guidance for churches supporting members in emotional distress.",
 };
 
@@ -18,7 +18,7 @@ export default function ChurchPage() {
         </div>
 
         <section className="bg-white rounded-lg p-8 shadow-md mb-12">
-          <h2 className="text-3xl font-bold text-[#b18c57] mb-6">
+          <h2 className="text-3xl font-bold text-[#DB910F] mb-6">
             Trauma-Informed Ministry
           </h2>
           <p className="text-lg text-gray-700 mb-4 font-semibold">
@@ -39,9 +39,9 @@ export default function ChurchPage() {
           </p>
         </section>
 
-        <div className="text-center bg-gradient-to-r from-[#209bab] to-[#b18c57] text-white rounded-lg p-12">
-          <h2 className="text-3xl font-bold mb-4">Creating Safe Spaces for Healing</h2>
-          <p className="text-xl max-w-3xl mx-auto">
+        <div className="text-center bg-[#202A30] border-t-4 border-[#DB910F] text-white rounded-lg p-12">
+          <h2 className="text-[#DB910F] text-3xl font-bold mb-4">Creating Safe Spaces for Healing</h2>
+          <p className="text-[#CBD5E1] text-xl max-w-3xl mx-auto">
             When the church understands trauma, it becomes a place of true refuge and restoration.
           </p>
         </div>

@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/book" },
   title: "Transforming Pain into Power – The Book",
   description:
-    "Discover Transforming Pain into Power by Diane Salman MBA—a faith-based testimony and roadmap for those facing trauma, mental distress, and emotional collapse.",
+    "Discover Transforming Pain into Power by Diane Salman, MBA—a faith-based testimony and roadmap for those facing trauma, mental distress, and emotional collapse.",
 };
 
 export default function BookPage() {
@@ -18,7 +18,7 @@ export default function BookPage() {
       <section className="px-6 py-16 mx-auto max-w-6xl lg:px-8">
         <div className="relative z-10 grid gap-10 lg:grid-cols-2 lg:items-center">
        <div className="relative z-30">
-            <p className="text-sm font-semibold tracking-wide text-teal-700 uppercase">
+            <p className="text-sm font-semibold tracking-wide text-[#0097B2] uppercase">
               The Book
             </p>
             <h1 className="mt-2 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
@@ -26,7 +26,7 @@ export default function BookPage() {
             </h1>
             <p className="mt-4 text-base leading-relaxed text-slate-700">
               <span className="font-semibold">Transforming Pain into Power</span>{" "}
-              is Diane Salman MBA&apos;s personal testimony and a faith-based guide
+              is Diane Salman, MBA&apos;s personal testimony and a faith-based guide
               for those walking through trauma-induced mental distress. It is
               written for individuals who have lost much, questioned God, and
               wondered if restoration is still possible.
@@ -41,14 +41,14 @@ export default function BookPage() {
     href="https://www.amazon.com/dp/B0FNBTLQJ6"
     target="_blank"
     rel="noopener noreferrer"
-    className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-teal-700 rounded-lg hover:bg-teal-800"
+    className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-white bg-[#0097B2] rounded-lg hover:bg-[#007f96]"
   >
     Buy on Amazon
   </a>
 
   <a
     href="#sample-chapter"
-    className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-teal-800 bg-teal-50 rounded-lg hover:bg-teal-100"
+    className="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold text-[#007f96] bg-[#0097B2]/10 rounded-lg hover:bg-[#0097B2]/15"
   >
     Download Free Memoir
   </a>
@@ -77,7 +77,7 @@ export default function BookPage() {
         </div>
 
         <div className="mb-8 text-center">
-          <p className="text-sm font-semibold tracking-wide text-teal-700 uppercase">
+          <p className="text-sm font-semibold tracking-wide text-[#0097B2] uppercase">
             Who It&apos;s For
           </p>
           <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl">
@@ -122,7 +122,7 @@ export default function BookPage() {
       {/* Inside the Book */}
       <section className="px-6 py-16 mx-auto max-w-6xl lg:px-8">
         <div className="mb-8 text-center">
-          <p className="text-sm font-semibold tracking-wide text-teal-700 uppercase">
+          <p className="text-sm font-semibold tracking-wide text-[#0097B2] uppercase">
             Inside the Book
           </p>
           <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl">
@@ -176,9 +176,9 @@ export default function BookPage() {
       </section>
 
       {/* Bulk Orders Section */}
-      <section className="px-6 py-16 mx-auto max-w-6xl border-t border-slate-100 bg-gradient-to-br from-teal-50 to-slate-50 lg:px-8">
+      <section className="px-6 py-16 mx-auto max-w-6xl border-t border-slate-100 bg-gradient-to-br from-[#0097B2]/5 to-slate-50 lg:px-8">
         <div className="mb-8 text-center">
-          <p className="text-sm font-semibold tracking-wide text-teal-700 uppercase">
+          <p className="text-sm font-semibold tracking-wide text-[#0097B2] uppercase">
             For Churches, Ministries & Organizations
           </p>
           <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl">
@@ -233,7 +233,7 @@ export default function BookPage() {
           <div className="space-y-3 text-sm text-slate-700 leading-relaxed">
             <p>
               For all customer support inquiries, please email{" "}
-              <a href="mailto:support@risetothrive-academy.com" className="text-teal-700 hover:text-teal-800 font-semibold">
+              <a href="mailto:support@risetothrive-academy.com" className="text-[#0097B2] hover:text-[#007f96] font-semibold">
                 support@risetothrive-academy.com
               </a>.
             </p>

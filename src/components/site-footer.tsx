@@ -2,20 +2,26 @@ import { HubSpotForm } from "./hubspot-form";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-slate-900 text-white">
+    <footer className="bg-[#182126] text-white">
       {/* Site-wide Footer Banner */}
-      <section className="border-t border-slate-800 bg-slate-900">
-        <div className="mx-auto max-w-6xl px-4 py-4 text-center text-[11px] font-semibold uppercase tracking-[0.18em] text-amber-300 md:text-xs">
-          Transforming Pain Into Power — One Life, One Family, One Generation at a Time.
+      <section className="bg-[#0097B2] text-white">
+        <div className="mx-auto max-w-5xl px-4 py-10 text-center md:py-14">
+          <p className="text-[26px] font-bold leading-tight sm:text-[28px] md:text-[32px]">
+            Transforming Pain Into Power<span className="align-super text-sm md:text-base">™</span>
+          </p>
+          <span className="mx-auto my-4 block h-0.5 w-16 rounded bg-white md:my-5" aria-hidden="true" />
+          <p className="text-2xl font-medium leading-snug">
+            One Life, One Family, One Generation at a Time.
+          </p>
         </div>
       </section>
       {/* Newsletter Section */}
-      <section className="border-b border-slate-800 py-12 px-6">
+      <section className="border-b border-white/10 py-12 px-6">
         <div className="container mx-auto max-w-4xl text-center">
-          <h2 className="text-2xl font-bold mb-3">
+          <h2 className="text-2xl font-bold text-[#DB910F] mb-3">
             Stay Connected
           </h2>
-          <p className="text-slate-300 mb-6 max-w-2xl mx-auto">
+          <p className="text-[#CBD5E1] mb-6 max-w-2xl mx-auto">
             Receive encouragement, trauma recovery insights, and updates on new resources to help you transform pain into power.
           </p>
 
@@ -30,28 +36,28 @@ export function SiteFooter() {
       </section>
 
       {/* Footer Links & Copyright */}
-      <section className="py-8 px-6">
+      <section className="bg-[#202A30] py-8 px-6">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center space-y-4">
-            <div className="flex items-center justify-center gap-6 text-sm text-slate-400">
+            <div className="flex items-center justify-center gap-6 text-sm text-[#CBD5E1]">
               <a href="/about" className="hover:text-white transition-colors">About</a>
               <a href="/speaking" className="hover:text-white transition-colors">Speaking</a>
               <a href="/book" className="hover:text-white transition-colors">Book</a>
               <a href="/corporate-sponsorships" className="hover:text-white transition-colors">Sponsorships</a>
             </div>
 
-            <p className="text-slate-400 text-sm">
-              © {new Date().getFullYear()} Diane Salman MBA. All rights reserved.
+            <p className="text-[#CBD5E1] text-sm">
+              © {new Date().getFullYear()} Diane Salman, MBA. All rights reserved.
             </p>
 
-            <p className="text-slate-500 text-xs">
-              Contact: <a href="mailto:admin@torahmathews.com" className="text-teal-400 hover:text-teal-300">admin@torahmathews.com</a>
+            <p className="text-[#CBD5E1] text-xs">
+              Contact: <a href="mailto:diane@diane-salman.com" className="text-[#0097B2] hover:text-white">diane@diane-salman.com</a>
             </p>
 
-            <p className="text-slate-400 text-xs mt-4">
-              Support: <a href="mailto:support@risetothrive-academy.com" className="text-teal-400 hover:text-teal-300">support@risetothrive-academy.com</a>
+            <p className="text-[#CBD5E1] text-xs mt-4">
+              Support: <a href="mailto:support@risetothrive-academy.com" className="text-[#0097B2] hover:text-white">support@risetothrive-academy.com</a>
             </p>
-            <p className="text-slate-500 text-xs">
+            <p className="text-[#CBD5E1] text-xs">
               All customer support must be handled in writing.
             </p>
           </div>

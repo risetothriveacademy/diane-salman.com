@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/blogs" },
-  title: "Articles & Resources - Diane Salman MBA",
+  title: "Articles & Resources - Diane Salman, MBA",
   description: "Faith-based trauma education, emotional healing, and mental wellness insights.",
 };
 
@@ -50,9 +50,9 @@ export default function BlogsPage() {
               key={post.id}
               className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow"
             >
-              <div className="h-48 bg-gradient-to-br from-[#209bab] to-[#b18c57]"></div>
+              <div className="h-48 bg-gradient-to-br from-[#0097B2] to-[#DB910F]"></div>
               <div className="p-6">
-                <div className="text-sm text-[#209bab] font-semibold mb-2">
+                <div className="text-sm text-[#0097B2] font-semibold mb-2">
                   {post.category}
                 </div>
                 <h2 className="text-2xl font-bold text-gray-900 mb-3">
@@ -61,7 +61,7 @@ export default function BlogsPage() {
                 <p className="text-gray-600 mb-4">{post.excerpt}</p>
                 <div className="flex items-center justify-between">
                   <span className="text-sm text-gray-500">{post.date}</span>
-                  <span className="text-[#209bab] font-semibold">
+                  <span className="text-[#0097B2] font-semibold">
                     Read More →
                   </span>
                 </div>

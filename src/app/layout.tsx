@@ -15,20 +15,29 @@ const geistMono = Geist_Mono({
 });
 
 const SITE_URL = "https://diane-salman.com";
-const SITE_NAME = "Diane Salman MBA";
+const SITE_NAME = "Diane Salman, MBA";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Diane Salman MBA - Faith-Based Trauma Recovery",
+  title: "Diane Salman, MBA - Faith-Based Trauma Recovery",
   description: "Empowered by Faith: Support for Christian Business Owners and Entrepreneurs Facing Spiritual Challenges",
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
+    images: [
+      {
+        url: "/diane-salman-hero.jpg",
+        width: 983,
+        height: 1202,
+        alt: "Diane Salman, MBA",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
+    images: ["/diane-salman-hero.jpg"],
   },
 };
 

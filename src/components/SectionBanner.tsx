@@ -4,7 +4,7 @@ type SectionBannerProps = {
 
 export function SectionBanner({ text }: SectionBannerProps) {
   return (
-    <div className="my-10 rounded-2xl bg-slate-900 px-6 py-4 text-center text-sm font-semibold uppercase tracking-[0.18em] text-amber-300 md:text-base">
+    <div className="my-10 rounded-2xl bg-[#202A30] px-6 py-4 text-center text-sm font-semibold uppercase tracking-[0.18em] text-[#DB910F] md:text-base">
       {text}
     </div>
   );
